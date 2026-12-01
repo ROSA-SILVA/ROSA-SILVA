@@ -5,7 +5,7 @@ Sou estudante de tecnologia apaixonado por resolver problemas com código.
 
 - 🔭 **Atualmente trabalhando em:** Meu primeiro portfólio em HTML e CSS.
 - 🌱 **Aprendendo:** Lógica de programação, Python e Git.
-- 📫 **Como falar comigo:** [rosadevfrontend@gamail.com]) ou no [LinkedIn](rosamariasilva).
+- 📫 **Como falar comigo:** rosadevfrontend@gamail.com ou no [LinkedIn](rosamariasilva).
 - ⚡ **Curiosidade:** ."Troquei minha área anterior."  pela tecnologia depois de perceber que a parte que eu mais gostava no meu antigo trabalho era otimizar processos." Antes de escrever código, passei anos como telefonista e no atendimento ao público. Foi lá que desenvolvi meu superpoder atual: investigar problemas confusos, manter a calma sob pressão e traduzir 'linguagem técnica' para pessoas reais."
       
 ##
